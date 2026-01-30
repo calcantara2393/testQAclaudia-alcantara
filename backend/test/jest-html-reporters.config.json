@@ -1,0 +1,6 @@
+{
+  "publicPath": "./test-results/html-report",
+  "filename": "report.html",
+  "expand": true,
+  "pageTitle": "E2E Test Report"
+}
